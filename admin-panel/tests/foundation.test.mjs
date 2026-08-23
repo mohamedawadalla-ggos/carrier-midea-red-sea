@@ -36,7 +36,7 @@ test("seed contains exactly 61 product rows", () => {
 });
 
 test("seed includes approved WhatsApp number", () => {
-  assert.match(seed, /201099055854/);
+  assert.match(seed, /201226198210/);
 });
 
 test("price workflow edits only eligible rows and supports approved publication retries", () => {

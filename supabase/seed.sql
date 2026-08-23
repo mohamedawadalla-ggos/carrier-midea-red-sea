@@ -77,9 +77,9 @@ on conflict (model_code) do update set
 insert into public.site_settings
 (key, category, label_ar, label_en, value_json, value_type, is_public, status, published_at)
 values
-('contact.whatsapp_number','contact','رقم واتساب','WhatsApp number',to_jsonb('201099055854'::text),'phone',true,'published',now()),
-('contact.phone_display','contact','رقم الهاتف المعروض','Displayed telephone',to_jsonb('+20 109 905 5854'::text),'phone',true,'published',now()),
-('contact.phone_tel','contact','رابط الاتصال','Telephone link',to_jsonb('+201099055854'::text),'phone',true,'published',now()),
+('contact.whatsapp_number','contact','رقم واتساب','WhatsApp number',to_jsonb('201226198210'::text),'phone',true,'published',now()),
+('contact.phone_display','contact','رقم الهاتف المعروض','Displayed telephone',to_jsonb('012 2619 8210'::text),'phone',true,'published',now()),
+('contact.phone_tel','contact','رابط الاتصال','Telephone link',to_jsonb('+201226198210'::text),'phone',true,'published',now()),
 ('contact.email','contact','البريد الإلكتروني','Public email',to_jsonb(''::text),'text',true,'draft',null),
 ('social.facebook_url','social','صفحة فيسبوك','Facebook page URL',to_jsonb(''::text),'url',true,'draft',null),
 ('social.instagram_url','social','صفحة إنستجرام','Instagram URL',to_jsonb(''::text),'url',true,'draft',null),
